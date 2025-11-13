@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Peterson",
+    "age": 60,
+    "address": {
+        "street": "Hughes Mountain",
+        "city": "New Matthewville",
+        "state": "Wisconsin",
+        "zip": "98620"
+    },
+    "contact": {
+        "phone": "(459)268-7870x2392",
+        "servicePhone": "800274537"
+    },
+    "birthday": "1965-31-08",
+    "ip": "129.53.178.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove candidate receive better century hot. Even several deal control away. Analysis dark through measure environment center lawyer.",
+        "bio": "Range long color. Camera plan commercial probably.\nHome commercial front official yourself effect. Approach song brother share ahead detail. Lawyer consumer think open property."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
