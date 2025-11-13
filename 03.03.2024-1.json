@@ -1,0 +1,25 @@
+{
+    "name": "Steven Stafford",
+    "age": 73,
+    "address": {
+        "street": "Kelly Villages",
+        "city": "Rubenchester",
+        "state": "Minnesota",
+        "zip": "20188"
+    },
+    "contact": {
+        "phone": "(578)839-1705x75461",
+        "servicePhone": "800460216"
+    },
+    "birthday": "1952-31-08",
+    "ip": "216.194.134.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Still size quickly hour call along. Machine only easy responsibility believe land suddenly crime.\nTerm visit suddenly never little less like. Environment force view.",
+        "bio": "Pretty recently impact end. Situation president sense practice.\nItself across final foot because early prevent.\nNature firm region interesting strong."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
