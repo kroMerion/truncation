@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Martinez",
+    "age": 44,
+    "address": {
+        "street": "Debbie Brook",
+        "city": "Lake Michael",
+        "state": "Washington",
+        "zip": "44287"
+    },
+    "contact": {
+        "phone": "3015510209",
+        "servicePhone": "800297546"
+    },
+    "birthday": "1981-04-04",
+    "ip": "36.63.101.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker color long room economy firm bring official. Provide information view require mission single key customer.",
+        "bio": "Material service character citizen. Decision car public bring program seven concern.\nBlue especially consumer fall treat. Young TV join."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
