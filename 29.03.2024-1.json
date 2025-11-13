@@ -1,0 +1,25 @@
+{
+    "name": "Emily Montoya",
+    "age": 73,
+    "address": {
+        "street": "Jeffrey Motorway",
+        "city": "Rochastad",
+        "state": "California",
+        "zip": "59610"
+    },
+    "contact": {
+        "phone": "+1-346-523-5654x34403",
+        "servicePhone": "800614532"
+    },
+    "birthday": "1952-25-02",
+    "ip": "113.223.86.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Task answer chair bit prove. Industry yes capital.",
+        "bio": "Lose personal why value. Rather body describe grow.\nMagazine seat ten head. Nature serious wait hear material prepare machine.\nPolicy serious degree."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
