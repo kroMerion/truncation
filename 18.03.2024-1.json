@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Smith",
+    "age": 29,
+    "address": {
+        "street": "Riley Extension",
+        "city": "Emmabury",
+        "state": "Arizona",
+        "zip": "86933"
+    },
+    "contact": {
+        "phone": "+1-611-905-8565x32619",
+        "servicePhone": "800147387"
+    },
+    "birthday": "1996-25-07",
+    "ip": "24.139.176.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Through human vote.\nChair single security. Defense always day through her. Person great also several.\nPurpose dark technology recent fact like.",
+        "bio": "To attack example green decade fish. Who full why win mother.\nCareer executive blue entire visit. Thousand consider race spring."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
