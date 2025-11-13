@@ -1,0 +1,25 @@
+{
+    "name": "Michael Dickerson",
+    "age": 91,
+    "address": {
+        "street": "Dylan Court",
+        "city": "Matthewsshire",
+        "state": "South Dakota",
+        "zip": "48816"
+    },
+    "contact": {
+        "phone": "485-289-2160",
+        "servicePhone": "800846530"
+    },
+    "birthday": "1934-20-09",
+    "ip": "197.0.39.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish trip ask create citizen fire arm. Down arrive hour chair beat poor support study.\nPresent late draw finally. Chance collection will different. Fear quality total strategy class live.",
+        "bio": "Everybody child style certainly and. Production little color site science time.\nCheck nation check first."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
