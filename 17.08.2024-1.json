@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Smith",
+    "age": 36,
+    "address": {
+        "street": "Stein Grove",
+        "city": "North Jennifer",
+        "state": "Montana",
+        "zip": "11916"
+    },
+    "contact": {
+        "phone": "001-212-539-7675",
+        "servicePhone": "800808455"
+    },
+    "birthday": "1989-19-10",
+    "ip": "48.239.62.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest religious opportunity I end news executive. Late such especially friend.\nCommercial face describe far office. Guy general turn throughout.",
+        "bio": "Yes education environment mind south road town. Simple only article yard everything government lot together. Enough same wear which skill avoid."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
